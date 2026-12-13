@@ -1,0 +1,6 @@
+{
+  "name": "EduTech 4 ULIS",
+  "description": "Kết nối tri thức, sáng tạo bài giảng — Dự án của sinh viên ULIS giúp sinh viên sư phạm ngoại ngữ tự thiết kế bài giảng điện tử và trò chơi hóa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

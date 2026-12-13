@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #EBF4FA;
+  --surf: rgba(255, 255, 255, 0.82);
+  --ink: #0B253C;
+  --mut: #1E4466;
+  --blue: #0B3C61;
+  --yel: #F6C83E;
+  --mint: #128773;
+  --line: rgba(176, 206, 232, 0.8);
+  --onblue: #ffffff;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 64px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    margin: 0;
+    background-color: #DCECF9;
+    background-image:
+      radial-gradient(ellipse 46% 38% at 14% 12%, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0) 68%),
+      radial-gradient(ellipse 52% 44% at 78% 10%, rgba(72, 148, 214, 0.48) 0%, rgba(72, 148, 214, 0) 68%),
+      radial-gradient(ellipse 44% 38% at 54% 24%, rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0) 66%),
+      radial-gradient(ellipse 54% 46% at 88% 36%, rgba(30, 152, 146, 0.30) 0%, rgba(30, 152, 146, 0) 66%),
+      radial-gradient(ellipse 58% 48% at 12% 48%, rgba(84, 154, 216, 0.44) 0%, rgba(84, 154, 216, 0) 70%),
+      radial-gradient(ellipse 46% 40% at 48% 58%, rgba(255, 255, 255, 0.90) 0%, rgba(255, 255, 255, 0) 65%),
+      radial-gradient(ellipse 56% 48% at 82% 72%, rgba(56, 130, 198, 0.42) 0%, rgba(56, 130, 198, 0) 68%),
+      radial-gradient(ellipse 48% 40% at 24% 84%, rgba(255, 255, 255, 0.88) 0%, rgba(255, 255, 255, 0) 66%),
+      radial-gradient(ellipse 52% 44% at 62% 94%, rgba(21, 154, 132, 0.30) 0%, rgba(21, 154, 132, 0) 68%),
+      radial-gradient(ellipse 36% 28% at 32% 32%, rgba(246, 200, 62, 0.14) 0%, rgba(246, 200, 62, 0) 68%),
+      linear-gradient(155deg, #F5FAFF 0%, #CEE4F7 38%, #E6F3FB 68%, #C7E3F5 100%);
+    background-attachment: fixed;
+    color: var(--ink);
+    font-family: "Be Vietnam Pro", system-ui, Arial, sans-serif;
+    font-size: 14.5px;
+    line-height: 1.55;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--mint);
+    outline-offset: 2px;
+  }
+}
+
+.monet-paper {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E");
+}
